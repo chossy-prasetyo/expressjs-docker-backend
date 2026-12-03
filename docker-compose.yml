@@ -3,7 +3,7 @@ services:
     build:
       context: .
       target: dev
-    command: sh -c "npx prisma generate && npm run dev"
+    command: sh -c "npx prisma generate && npm run dev:docker"
     ports:
       - "${APP_PORT}:${APP_PORT}"
     environment:

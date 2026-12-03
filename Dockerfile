@@ -8,7 +8,7 @@ FROM base AS dev
 RUN npm install
 COPY . .
 RUN npx prisma generate
-CMD ["npm", "run", "dev"]
+CMD ["npm", "run", "dev:docker"]
 
 # ---------- PROD ----------
 FROM base AS prod
