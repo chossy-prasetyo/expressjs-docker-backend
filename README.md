@@ -6,7 +6,7 @@ Backend application for manage contact. User can register & login, create contac
 
 Node.js, Express.js, MySQL, Prisma
 
-## API Spesification
+## API Specification
 
 Look at docs directory, there are specifications for all API
 
