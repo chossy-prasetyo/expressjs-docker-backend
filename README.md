@@ -10,7 +10,7 @@ Node.js, Express.js, MySQL, Prisma
 
 Look at docs directory, there are specifications for all API
 
-## Setup Project
+## Project Setup
 
 ```bash
 # install dependencies
